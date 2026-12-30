@@ -1,191 +1,233 @@
 quiz_id: BIO1
 web_urls:
-- https://www.bbc.co.uk/bitesize/guides/zpqpqhv/revision/5
-- https://www.bbc.co.uk/bitesize/guides/zpqpqhv/revision/6
-- https://www.bbc.co.uk/bitesize/guides/zpqpqhv/revision/4
-title: The Science of Microscopy and Cell Observation
-resource_text: '# Understanding Cells and Microscopy
+- https://www.bbc.co.uk/bitesize/guides/z89mk2p/revision/4
+- https://www.bbc.co.uk/bitesize/guides/z89mk2p/revision/5
+- https://www.bbc.co.uk/bitesize/guides/z89mk2p/revision/6
+title: The Human Digestive System and Enzyme Function
+resource_text: 'The human digestive system is a complex organ system responsible for
+  breaking down large, insoluble food molecules into smaller, soluble molecules that
+  can be absorbed into the bloodstream. A healthy diet requires three major nutrients:
+  carbohydrates, proteins, and lipids. Digestion is the process of breaking these
+  down—both mechanically and chemically—while absorption is the process of taking
+  the resulting simple molecules into the body. The absorbed products are then used
+  to build new carbohydrates, lipids, and proteins, and some glucose is used directly
+  in respiration.
 
 
-  ## The Nature of Organisms
+  ### Regions of the Digestive System
 
-  All living organisms are composed of cells. In most cases, these organisms are multicellular,
-  meaning they are made up of many cells. These cells are often specialised, which
-  means they have evolved or adapted to perform a particular job within the organism.
-  Because cells are generally very small, scientists require specialised equipment,
-  specifically microscopes, to study them in sufficient detail.
-
-
-  ## The History of the Microscope
-
-  While the exact identity of the person who first invented the microscope remains
-  unknown, the development of this tool has followed several key historical stages.
-  In the 1590s, Dutch spectacle makers, the Janssen family, experimented with placing
-  lenses into tubes. This led to the creation of the first compound microscope. A
-  compound microscope is defined by its use of two lenses: an objective lens and an
-  eyepiece. The objective lens, which has a very short focal length, creates a greatly
-  magnified image, which is then magnified further by the eyepiece. Although none
-  of the original Janssen microscopes have survived, it is estimated that they provided
-  magnification between ×3 and ×9.
+  Digestion begins in the mouth, where teeth mechanically break food down and the
+  chemical digestion of carbohydrates starts. Muscular contractions called peristalsis
+  push the food down the oesophagus into the stomach. In the stomach, protein digestion
+  begins, and small molecules like alcohol are absorbed. The stomach also produces
+  hydrochloric acid, which kills pathogens and provides the acidic conditions required
+  for stomach enzymes to work efficiently.
 
 
-  In 1650, the British scientist Robert Hooke, who is also renowned for his work on
-  the law of elasticity in physics, used a compound microscope to observe and draw
-  cells. Later, in the late 1600s, the Dutch scientist Antonie van Leeuwenhoek constructed
-  a microscope using a single spherical lens. This device was significantly more powerful,
-  capable of magnifying objects up to ×275. By the 1800s, the optical quality of lenses
-  had improved drastically, leading to the development of microscopes that are similar
-  in design to those used in modern laboratories today. Throughout this history, the
-  magnification of light microscopes has steadily increased, though there is a physical
-  limit to this technology, with modern light microscopes reaching a maximum magnification
-  of approximately ×1500.
+  The small intestine is divided into two main regions: the duodenum and the ileum.
+  The duodenum continues the digestion of carbohydrates and proteins and begins the
+  digestion of lipids. Here, bile—produced in the liver and stored in the gall bladder—is
+  released to neutralise the acidic stomach mixture, creating alkaline conditions
+  for intestinal enzymes. Bile also emulsifies lipids, breaking large droplets into
+  smaller ones to increase the surface area for faster enzyme action. The ileum completes
+  the digestion of carbohydrates and proteins into single sugars and amino acids,
+  and it is the site where single sugars, amino acids, fatty acids, and glycerol are
+  absorbed. Finally, the large intestine absorbs water from the remaining waste and
+  egests undigested food as faeces.
 
 
-  ## Resolution and Detail
+  ### Absorption and Surface Area
 
-  Magnification is not the only important factor when viewing cells; the level of
-  detail visible is equally critical. This detail is determined by the resolution,
-  or resolving power, of the microscope. Resolution is defined as the ability to distinguish
-  two separate points as distinct entities rather than seeing them merged into one.
-  If a digital photograph is enlarged beyond a certain point, it becomes blurry because
-  the resolution is insufficient to show more detail; the same principle applies to
-  microscopy.
-
-
-  Light microscopes have a resolution of approximately 0.2 micrometres (μm), or 200
-  nanometres (nm). This means they cannot distinguish between two points that are
-  closer together than 200 nm. A nanometre is one billionth of a metre, expressed
-  as 1 × 10^-9 metres.
+  The small intestine is highly adapted for efficient absorption. Its wall is folded
+  and covered in finger-like projections called villi, which provide a large surface
+  area. Furthermore, the epithelial cells covering each villus have their own microscopic
+  projections called microvilli, increasing the surface area even further. Villi also
+  have thin walls (one cell thick) to provide a short diffusion distance, and a rich
+  network of blood capillaries to maintain a steep concentration gradient. Most digested
+  food passes through the epithelial cells into the blood to be carried to the liver,
+  while digested lipids enter the lacteals.
 
 
-  ## Electron Microscopy
+  ### The Role of Enzymes
 
-  To see structures that are invisible to light microscopes, scientists use electron
-  microscopes, which employ a beam of electrons instead of light rays. There are two
-  primary types:
-
-  1. The Scanning Electron Microscope (SEM): This type has a large field of view,
-  making it ideal for examining the surface structure of specimens. SEMs are typically
-  used at lower magnifications.
-
-  2. The Transmission Electron Microscope (TEM): This is used to examine thin slices
-  or sections of cells or tissue. TEMs offer a maximum magnification of around ×1,000,000,
-  and images can be further enlarged photographically. The limit of resolution for
-  a TEM is now less than 1 nm, allowing for the observation of cellular structures
-  that light microscopes cannot detect.
+  Enzymes are proteins that act as biological catalysts, speeding up chemical reactions
+  without being used up. Each enzyme has a unique 3D shape with a specifically shaped
+  active site. The ''lock and key'' hypothesis explains that only a complementary
+  substrate fits into an enzyme''s active site to form an enzyme-substrate complex,
+  like a key into a lock. Because of this shape, enzymes are specific to one type
+  of chemical reaction.
 
 
-  ## Investigating Cells with a Light Microscope
+  Enzyme activity is affected by temperature and pH. At low temperatures, molecular
+  movement is slow, leading to fewer successful collisions. As temperature increases,
+  kinetic energy and enzyme activity rise until an optimum temperature is reached
+  (around 37°C in humans). However, high temperatures break the bonds holding the
+  enzyme together and cause it to denature, meaning the active site changes shape
+  and the substrate no longer fits. Similarly, pH affects the charges on the amino
+  acids that maintain the enzyme''s shape. Extremes of pH can permanently denature
+  an enzyme. Different enzymes have different optimum pH levels; for example, pepsin
+  in the stomach works best at pH 1.5–2.0, while trypsin in the duodenum works best
+  at pH 7.5–8.0.
 
-  When using a light microscope, specific procedures must be followed. When first
-  examining a slide, one should rotate the objective lenses so that the low-power
-  lens (e.g., ×10) is in line with the stage. Safety is paramount: users must be careful
-  with bright illumination, handle microscope stains with caution, and be mindful
-  when using coverslips and slides.
+
+  ### Digestive Enzyme Groups
+
+  There are three main groups of digestive enzymes:
+
+  1. **Carbohydrases**: These break down carbohydrates. Amylase breaks starch into
+  maltose. In the mouth, salivary amylase is produced by the salivary glands. In the
+  duodenum, pancreatic amylase is produced by the pancreas. Finally, maltase in the
+  ileum wall breaks maltose into glucose.
+
+  2. **Proteases**: These break down proteins. Pepsin (produced in the stomach) begins
+  the breakdown of proteins into smaller peptides and amino acids. Trypsin (produced
+  by the pancreas and acting in the duodenum) continues this process. Peptidase (in
+  the ileum) completes the breakdown of peptides into amino acids.
+
+  3. **Lipases**: Produced by the pancreas, lipase acts in the duodenum to break down
+  lipids into fatty acids and glycerol.
 
 
-  Recording observations is a vital part of the process. This can be done through
-  labelled diagrams or digital images. When using low power, a diagram should be drawn
-  to act as a plan, showing the arrangement of distinct regions of tissue or the outlines
-  of individual cells. A high-power diagram should then be produced to show a detailed
-  image of a specific part of the slide, such as a single cheek or onion cell.'
+  By coordinating these specific enzymes, bile, and specialised organ structures across
+  different regions of the gut, the body efficiently converts complex food molecules
+  into the simple, soluble forms required for energy, growth, and repair.'
 multiple_choice:
 - question_num: 1
-  text: What is the maximum magnification of a light microscope?
-  A: ×275
-  B: ×1000
-  C: ×1500
-  D: ×1,000,000
+  text: Which nutrient group is broken down by lipase?
+  A: Carbohydrates
+  B: Proteins
+  C: Lipids
+  D: Amino acids
   answer: C
   points: 1
-  explanation: The text states the maximum magnification with a light microscope is
-    around ×1500.
+  explanation: Lipase is the enzyme responsible for breaking down lipids into fatty
+    acids and glycerol.
 - question_num: 2
-  text: What is the resolution of a light microscope?
-  A: 0.2 μm
-  B: 1 nm
-  C: 200 μm
-  D: 1000 nm
+  text: Where does the digestion of protein begin?
+  A: Mouth
+  B: Stomach
+  C: Duodenum
+  D: Ileum
+  answer: B
+  points: 1
+  explanation: The source text states that the stomach is the region where the digestion
+    of protein begins.
+- question_num: 3
+  text: What is the function of villi and microvilli?
+  A: To produce digestive enzymes
+  B: To increase the surface area for absorption
+  C: To break down lipids
+  D: To regulate body temperature
+  answer: B
+  points: 1
+  explanation: Villi and microvilli are projections that increase the surface area
+    over which digested food is absorbed.
+- question_num: 4
+  text: What happens to an enzyme when it is denatured?
+  A: It works faster
+  B: It changes the substrate
+  C: The active site changes shape
+  D: It becomes more soluble
+  answer: C
+  points: 1
+  explanation: Denaturation changes the shape of the active site, preventing the substrate
+    from fitting.
+- question_num: 5
+  text: Which enzyme is produced by the salivary glands?
+  A: Pepsin
+  B: Trypsin
+  C: Salivary amylase
+  D: Maltase
+  answer: C
+  points: 1
+  explanation: The table in the text identifies salivary amylase as being produced
+    by the salivary glands.
+- question_num: 6
+  text: What is the optimum pH range for stomach protease (pepsin)?
+  A: 1.5 - 2.0
+  B: '6.8'
+  C: 7.5 - 8.0
+  D: 7.0 - 7.4
   answer: A
   points: 1
-  explanation: The text states the resolution of a light microscope is around 0.2
-    μm, or 200 nm.
-- question_num: 3
-  text: Which microscope is best for examining the surface structure of specimens?
-  A: Compound microscope
-  B: Transmission electron microscope
-  C: Scanning electron microscope
-  D: Light microscope
-  answer: C
-  points: 1
-  explanation: The text states the scanning electron microscope (SEM) has a large
-    field of view and is used to examine the surface structure of specimens.
-- question_num: 4
-  text: What does a compound microscope use to magnify images?
-  A: A single spherical lens
-  B: A beam of electrons
-  C: An objective lens and an eyepiece
-  D: A digital sensor
-  answer: C
-  points: 1
-  explanation: 'The text defines a compound microscope as one that uses two lenses:
-    the objective lens and the eyepiece.'
-- question_num: 5
-  text: What is the definition of resolution?
-  A: The ability to make an image larger
-  B: The ability to see two points as two points rather than merged
-  C: The area seen when looking through a microscope
-  D: The brightness of the illumination
-  answer: B
-  points: 1
-  explanation: The text defines resolution as the ability to see two points as two
-    points, rather than merged into one.
-- question_num: 6
-  text: How is a nanometre written in standard form?
-  A: 1 × 10^-6 m
-  B: 1 × 10^-3 m
-  C: 1 × 10^-9 m
-  D: 1 × 10^-12 m
-  answer: C
-  points: 1
-  explanation: The text states one nanometre is 1 × 10^-9 m.
+  explanation: The table provided in the text lists the optimum pH for stomach protease
+    (pepsin) as 1.5 - 2.0.
 - question_num: 7
-  text: Which microscope is used to examine thin slices of cells or tissue?
-  A: Scanning electron microscope
-  B: Transmission electron microscope
-  C: Light microscope
-  D: Spherical lens microscope
-  answer: B
-  points: 1
-  explanation: The text states the transmission electron microscope (TEM) is used
-    to examine thin slices or sections of cells or tissue.
-- question_num: 8
-  text: Who constructed a microscope with a single spherical lens in the late 1600s?
-  A: Robert Hooke
-  B: The Janssens
-  C: Antonie van Leeuwenhoek
-  D: AQA
-  answer: C
-  points: 1
-  explanation: The text identifies Antonie van Leeuwenhoek as the scientist who constructed
-    a microscope with a single spherical lens.
-- question_num: 9
-  text: What is the maximum magnification of a transmission electron microscope?
-  A: ×1500
-  B: ×275
-  C: ×100,000
-  D: ×1,000,000
+  text: What are the products of lipid digestion?
+  A: Glucose
+  B: Amino acids
+  C: Maltose
+  D: Fatty acids and glycerol
   answer: D
   points: 1
-  explanation: The text states TEMs have a maximum magnification of around ×1,000,000.
+  explanation: Lipase breaks down lipids into fatty acids and glycerol.
+- question_num: 8
+  text: Which region of the digestive system is responsible for the absorption of
+    water?
+  A: Mouth
+  B: Stomach
+  C: Duodenum
+  D: Large intestine
+  answer: D
+  points: 1
+  explanation: The large intestine is identified as the region for the absorption
+    of water and egestion of undigested food.
+- question_num: 9
+  text: What is the 'lock and key' hypothesis?
+  A: A theory about how food enters the stomach
+  B: A model explaining enzyme specificity
+  C: A method for measuring pH
+  D: A way to describe how villi absorb nutrients
+  answer: B
+  points: 1
+  explanation: The lock and key hypothesis is the theory for the way in which enzymes
+    work, comparing specificity to a key and its lock.
+- question_num: 10
+  text: What is the primary role of the pancreas in digestion?
+  A: Absorption of water
+  B: Production of enzymes like pancreatic amylase, trypsin, and lipase
+  C: Egestion of undigested food
+  D: Beginning the digestion of carbohydrates in the mouth
+  answer: B
+  points: 1
+  explanation: The pancreas produces pancreatic amylase, trypsin, and lipase.
+- question_num: 11
+  text: Why does high temperature affect enzyme activity?
+  A: It increases molecular movement
+  B: It breaks the weak forces holding the enzyme's shape together
+  C: It changes the pH of the environment
+  D: It makes the substrate smaller
+  answer: B
+  points: 1
+  explanation: High temperatures break the weak forces that hold the enzyme's unique
+    shape together, leading to denaturation.
+- question_num: 12
+  text: What is the substrate for the enzyme pepsin?
+  A: Starch
+  B: Maltose
+  C: Proteins
+  D: Lipids
+  answer: C
+  points: 1
+  explanation: Pepsin is a protease, which breaks down proteins.
+- question_num: 13
+  text: What happens to digested lipids?
+  A: They enter the blood and go to the liver
+  B: They are egested as waste
+  C: They pass through the gut wall and enter the lacteals
+  D: They are converted into starch
+  answer: C
+  points: 1
+  explanation: The text states that digested lipids pass through the gut wall and
+    enter the lacteals.
 long_answer:
   question_num: 1
-  text: Compare and contrast the light microscope and the transmission electron microscope
-    (TEM) in terms of their magnification, resolution, and primary uses.
+  text: Explain how the structure of the small intestine is adapted for the absorption
+    of food, and describe the role of enzymes in the digestion of carbohydrates.
   points: 6
-  rubric: The answer should mention that light microscopes have a maximum magnification
-    of ×1500 and a resolution of 200 nm, whereas TEMs have a magnification of ×1,000,000
-    and a resolution of less than 1 nm. It should note that light microscopes use
-    light rays while TEMs use electron beams, and that TEMs are used for thin slices
-    of cells/tissue while light microscopes are used for general cell observation.
-image_url: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Compound_Microscope_%28cropped%29.JPG/960px-Compound_Microscope_%28cropped%29.JPG
+  rubric: The answer should mention that the small intestine wall is folded and contains
+    villi, which are covered in microvilli to increase surface area. It should also
+    explain that carbohydrases (like amylase and maltase) break down carbohydrates
+    into simple sugars (like glucose) in specific regions such as the mouth, duodenum,
+    and ileum.
+image_url: https://bam.files.bbci.co.uk/bam/live/content/zwwmgdm/large
