@@ -1,0 +1,128 @@
+quiz_id: CHEM5
+web_urls:
+- https://www.bbc.co.uk/bitesize/guides/zg923k7/revision/1
+- https://www.bbc.co.uk/bitesize/guides/zg923k7/revision/2
+- https://www.bbc.co.uk/bitesize/guides/zg923k7/revision/3
+title: The Evolution and Structure of the Periodic Table
+resource_text: 'The development of the periodic table represents a significant milestone
+  in the history of chemistry. Before scientists understood the subatomic particles—protons,
+  neutrons, and electrons—that make up an atom, they attempted to classify elements
+  by arranging them in order of their atomic weights. Atomic weight is equivalent
+  to what is now known as relative atomic mass, which is the mean relative mass of
+  the atoms of different isotopes in an element compared to one-twelfth of a carbon-12
+  atom. Early attempts at creating a periodic table were often incomplete because
+  many elements remained undiscovered, and some elements were incorrectly grouped
+  with others that did not share similar properties.
+
+
+  Dmitri Mendeleev, a Russian chemist, made a breakthrough in 1869 when he published
+  his periodic table. Mendeleev organized the elements by increasing atomic weight
+  while carefully considering the chemical properties of the elements and their compounds.
+  This approach allowed his table to show elements with similar chemical properties
+  in the same groups. Crucially, Mendeleev left gaps in his table for elements that
+  had not yet been discovered. By analyzing the properties of the elements surrounding
+  these gaps, he was able to predict the properties of the missing elements. A famous
+  example is his prediction of ''eka-silicon,'' which was later discovered as germanium.
+  The properties of germanium matched Mendeleev''s predictions, providing strong evidence
+  for the validity of his table.
+
+
+  Despite his success, Mendeleev encountered issues with ''pair reversals,'' where
+  some elements appeared to be in the wrong order based on atomic weight. For instance,
+  iodine has a lower atomic weight than tellurium, yet it shares chemical properties
+  with chlorine and bromine. To ensure iodine was grouped correctly with these elements,
+  Mendeleev swapped the positions of iodine and tellurium. We now know that these
+  reversals occur because of isotopes—atoms of the same element with different numbers
+  of neutrons. Tellurium has abundant isotopes (tellurium-128 and 130) that give it
+  a higher relative atomic mass than iodine, even though iodine has a higher atomic
+  number.
+
+
+  In the modern periodic table, elements are arranged by increasing atomic number,
+  which is the number of protons in the nucleus. The table is organized into horizontal
+  rows called periods and vertical columns called groups. Elements in the same group
+  share similar chemical properties because they occur at regular intervals. The position
+  of an element in the table is directly linked to its electronic structure, which
+  describes how electrons are arranged in shells around the nucleus. Electrons occupy
+  the lowest available energy levels first, starting with the shell nearest the nucleus.
+  The first shell can hold up to 2 electrons, the second up to 8, and the third up
+  to 8 for elements with atomic numbers 1 to 20. The number of shells indicates the
+  period number, while the number of electrons in the outermost shell corresponds
+  to the group number. The total number of electrons in all shells is equal to the
+  atomic number.'
+multiple_choice:
+- question_num: 1
+  text: Who published the first periodic table in 1869?
+  A: Dmitri Mendeleev
+  B: Big Manny
+  C: John Dalton
+  D: Isaac Newton
+  answer: A
+  points: 1
+  explanation: The text states that Dmitri Mendeleev published his first periodic
+    table in 1869.
+- question_num: 2
+  text: What was the primary basis for arranging elements in early periodic tables?
+  A: Atomic number
+  B: Atomic weight
+  C: Number of neutrons
+  D: Electronic structure
+  answer: B
+  points: 1
+  explanation: Early periodic tables were arranged in order of atomic weights.
+- question_num: 3
+  text: What did Mendeleev do to account for undiscovered elements?
+  A: He ignored them
+  B: He guessed their names
+  C: He left gaps in his table
+  D: He placed them at the end
+  answer: C
+  points: 1
+  explanation: Mendeleev left gaps in his table for elements not known at the time.
+- question_num: 4
+  text: What is the modern periodic table arranged by?
+  A: Atomic weight
+  B: Relative atomic mass
+  C: Atomic number
+  D: Number of neutrons
+  answer: C
+  points: 1
+  explanation: In the modern periodic table, elements are in order of atomic number.
+- question_num: 5
+  text: What is the maximum number of electrons the first shell can hold?
+  A: '1'
+  B: '2'
+  C: '8'
+  D: '18'
+  answer: B
+  points: 1
+  explanation: The first shell can hold a maximum of 2 electrons.
+- question_num: 6
+  text: What does the number of shells in an electronic structure correspond to?
+  A: Group number
+  B: Atomic number
+  C: Period number
+  D: Number of neutrons
+  answer: C
+  points: 1
+  explanation: The number of shells corresponds to the period number.
+- question_num: 7
+  text: What does the number of electrons in the outermost shell indicate?
+  A: Group number
+  B: Period number
+  C: Atomic weight
+  D: Number of protons
+  answer: A
+  points: 1
+  explanation: The number of electrons in the outermost shell corresponds to the group
+    number.
+- question_num: 8
+  text: What is the maximum number of electrons the second shell can hold?
+  A: '2'
+  B: '4'
+  C: '8'
+  D: '16'
+  answer: C
+  points: 1
+  explanation: The second shell can hold a maximum of 8 electrons.
+image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Mendeleev_1904_Periodic_Table.png/960px-Mendeleev_1904_Periodic_Table.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20190728160846
