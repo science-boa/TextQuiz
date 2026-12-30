@@ -1,0 +1,226 @@
+quiz_id: CHEM7
+web_urls:
+- https://www.bbc.co.uk/bitesize/guides/zqwtcj6/revision/6
+- https://www.bbc.co.uk/bitesize/guides/zqwtcj6/revision/7
+- https://www.bbc.co.uk/bitesize/guides/zqwtcj6/revision/8
+title: 'Understanding Group 7: The Halogens'
+resource_text: '### Group 7: The Halogens
+
+
+  Group 7 of the periodic table, located in the vertical column next to Group 0 (also
+  referred to as Group 17 in modern IUPAC tables), consists of non-metal elements
+  known as the **halogens**. The term *halogen* translates to "salt-producing," reflecting
+  their ability to form a wide range of salts—called **halides**—when reacting with
+  metals. These elements share similar chemical properties because they all possess
+  seven electrons in their outer shell (highest occupied energy level).
+
+
+  #### Physical Properties
+
+  Halogens exist as **diatomic** simple molecules (F<sub>2</sub>, Cl<sub>2</sub>,
+  Br<sub>2</sub>, I<sub>2</sub>), with each molecule consisting of a pair of halogen
+  atoms joined by a single covalent bond. A clear trend exists in their physical properties:
+  as you move down the group, the relative molecular mass increases. This leads to
+  an increase in melting and boiling points. This occurs because the molecules become
+  larger, causing the intermolecular forces between them to become stronger. Consequently,
+  more thermal energy is required to overcome these forces to change the state of
+  the substance.
+
+
+  At room temperature (about 20 °C):
+
+  * **Fluorine** is a very pale yellow gas.
+
+  * **Chlorine** is a pale green gas.
+
+  * **Bromine** is a dark red-brown liquid (and one of only two elements liquid at
+  room temperature).
+
+  * **Iodine** is a shiny, purple-black solid that can sublime into a purple vapour
+  when gently warmed.
+
+  * **Astatine**, located below iodine, is predicted to be a dark solid at room temperature
+  with significantly higher melting and boiling points.
+
+
+  #### Chemical Properties
+
+  Because all halogens have seven electrons in their outer shell, they react by gaining
+  one electron to achieve a stable, complete outer shell (noble gas configuration),
+  forming negatively charged **halide ions** (such as Cl<sup>−</sup>, Br<sup>−</sup>,
+  and I<sup>−</sup>). The reactivity of halogens decreases as you move down the group.
+  This is explained by atomic structure: as you go down the group, atoms gain extra
+  electron shells and become larger, so the outer shell is further from the positively
+  charged nucleus. Shielding from inner electron shells also increases, which reduces
+  the electrostatic attraction between the nucleus and an incoming electron. Therefore,
+  an outer electron is gained less easily, making elements lower in the group less
+  reactive.
+
+
+  #### Reactions with Metals
+
+  Halogens react with metals to produce metal halide salts held together by ionic
+  bonding. For instance, sodium reacts with chlorine to form sodium chloride (a white
+  crystalline solid). This reaction is vigorous, often producing a bright orange-yellow
+  flame and clouds of white salt. The reactivity trend is evident when reacting halogens
+  with heated iron wool: fluorine reacts aggressively even with cold iron, while chlorine
+  and bromine require hot iron to glow and form iron(III) halides, and iodine reacts
+  much more slowly in vapour form.
+
+
+  #### Reactions with Non-Metals
+
+  Halogens react with non-metals such as hydrogen to form **hydrogen halides** (for
+  example, hydrogen chloride, HCl). These compounds are gases at room temperature
+  and dissolve in water to create acidic solutions, such as hydrochloric acid (because
+  the molecules ionise to release H<sup>+</sup> ions). The reactivity trend holds
+  true here as well: fluorine can explode with hydrogen even at room temperature in
+  the dark, chlorine reacts explosively in sunlight, bromine reacts only on heating,
+  and iodine requires strong heating for a very slow, reversible reaction.
+
+
+  #### Displacement Reactions
+
+  A more reactive halogen can **displace** a less reactive halogen from an aqueous
+  solution of its salts. For example, chlorine can displace iodine from potassium
+  iodide:
+
+
+  `chlorine + potassium iodide → potassium chloride + iodine`
+
+
+  This is a direct consequence of the reactivity trend: elements higher in the group
+  are more effective at attracting and gaining electrons (acting as stronger oxidising
+  agents) than those below them. In this example, chlorine atoms take electrons from
+  iodide ions to form chloride ions and free iodine molecules. Because iodine is less
+  reactive than chlorine, it cannot displace chlorine from sodium chloride, so no
+  reaction occurs.'
+multiple_choice:
+- question_num: 1
+  text: What is the primary reason halogens have similar chemical properties?
+  A: They are all gases at room temperature.
+  B: They have the same number of electrons in their outer shell.
+  C: They are all located in the same period.
+  D: They have the same atomic mass.
+  answer: B
+  points: 1
+  explanation: The text states that elements in the same group have the same number
+    of electrons in their outer shell, which makes their chemical properties similar.
+- question_num: 2
+  text: What happens to the melting point of halogens as you move down the group?
+  A: It decreases.
+  B: It stays the same.
+  C: It increases.
+  D: It becomes unpredictable.
+  answer: C
+  points: 1
+  explanation: The text explains that the further down the group an element is, the
+    higher its melting point.
+- question_num: 3
+  text: Why do boiling points increase as you go down Group 7?
+  A: The covalent bonds become stronger.
+  B: The atoms become smaller.
+  C: Intermolecular forces become stronger.
+  D: The number of protons decreases.
+  answer: C
+  points: 1
+  explanation: As molecules become larger, intermolecular forces become stronger requiring
+    more energy to overcome.
+- question_num: 4
+  text: When a halogen reacts, what do its atoms gain?
+  A: One proton
+  B: One neutron
+  C: One electron
+  D: Two electrons
+  answer: C
+  points: 1
+  explanation: A group 7 atom is missing one electron from its outer shell. It gains
+    this when it reacts.
+- question_num: 5
+  text: What is the product of the reaction between sodium and chlorine?
+  A: Sodium chlorate
+  B: Sodium chloride
+  C: Sodium hydride
+  D: Sodium fluoride
+  answer: B
+  points: 1
+  explanation: ' sodium + chlorine → sodium chloride.'
+- question_num: 6
+  text: How does the reactivity of halogens change down the group?
+  A: It increases.
+  B: It decreases.
+  C: It remains constant.
+  D: It fluctuates.
+  answer: B
+  points: 1
+  explanation: The text explicitly states that the reactivity of the elements decreases
+    down the group.
+- question_num: 7
+  text: Which halogen is the most reactive?
+  A: Fluorine
+  B: Chlorine
+  C: Bromine
+  D: Iodine
+  answer: A
+  points: 1
+  explanation: Since reactivity decreases down the group, the element at the top (Fluorine)
+    is the most reactive.
+- question_num: 8
+  text: What is a displacement reaction in Group 7?
+  A: A more reactive halogen replaces a less reactive one.
+  B: A metal replaces a halogen.
+  C: A halogen replaces a noble gas.
+  D: A halogen replaces a hydrogen atom.
+  answer: A
+  points: 1
+  explanation: The text defines this as a more reactive halogen displacing a less
+    reactive halogen from its salt solution.
+- question_num: 9
+  text: Why is it harder for a group 7 atom  to gain an electron as you move down
+    Group 7?
+  A: The atoms become smaller.
+  B: The outer shell is closer to the nucleus.
+  C: The force of attraction between the nucleus and outer shell decreases.
+  D: The number of electrons in the outer shell increases.
+  answer: C
+  points: 1
+  explanation: The text explains that as atoms get larger, the outer shell is further
+    from the nucleus, decreasing the attraction.
+- question_num: 10
+  text: Can iodine displace chlorine from sodium chloride?
+  A: Yes, because it is a solid.
+  B: Yes, because it is a halogen.
+  C: No, because it is less reactive than chlorine.
+  D: No, because it is a gas.
+  answer: C
+  points: 1
+  explanation: Iodine cannot displace chlorine because it is less reactive.
+- question_num: 11
+  text: What is the colour of chlorine at room temperature?
+  A: Brown
+  B: Purple-black
+  C: Pale green
+  D: White
+  answer: C
+  points: 1
+  explanation: Chlorine as pale green gas.
+- question_num: 12
+  text: What type of bond holds the atoms together in a halogen molecule?
+  A: Ionic bond
+  B: Covalent bond
+  C: Metallic bond
+  D: Hydrogen bond
+  answer: B
+  points: 1
+  explanation: The text states that halogen atoms are joined by a single covalent
+    bond.
+long_answer:
+  question_num: 1
+  text: Explain the trend in reactivity for Group 7 elements as you move down the
+    group. In your answer, refer to atomic structure and the process of ion formation.
+  points: 6
+  rubric: The answer must explain that reactivity decreases down the group. It must
+    mention that atoms become larger, the outer shell becomes further from the nucleus,
+    the force of attraction between the nucleus and the outer shell decreases, and
+    therefore an outer electron is gained less easily to form a negative ion.
+image_url: https://bam.files.bbci.co.uk/bam/live/content/zcpbjty/large
