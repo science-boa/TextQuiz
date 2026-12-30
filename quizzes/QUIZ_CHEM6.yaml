@@ -1,0 +1,176 @@
+quiz_id: CHEM6
+web_urls:
+- https://www.bbc.co.uk/bitesize/guides/zqwtcj6/revision/1
+- https://www.bbc.co.uk/bitesize/guides/zqwtcj6/revision/3
+- https://www.bbc.co.uk/bitesize/guides/zqwtcj6/revision/4
+title: Understanding Group 0 and Group 1 Elements
+resource_text: 'The periodic table is a tabular representation of all known elements,
+  ordered by their atomic number. Elements within the same group of the periodic table
+  exhibit distinct trends in their physical properties, such as boiling and melting
+  points. A key reason for these shared characteristics is that elements in the same
+  group possess the same number of electrons in their outer shell, which leads to
+  similar chemical properties. This guide explores two specific groups: Group 0 and
+  Group 1.
+
+
+  Group 0, often referred to as the noble gases, consists of non-metal elements located
+  in the vertical column on the far right of the periodic table. These elements are
+  known for their lack of chemical reactivity and exist as single atoms. A notable
+  physical trend in Group 0 is the change in boiling points as one moves down the
+  group. Helium, located at the top, has the lowest boiling point of any element.
+  As we descend the group, the atoms become larger, and the intermolecular forces
+  between them become stronger. Because these attractive forces strengthen, more energy
+  is required to overcome them, resulting in an increase in boiling points. For instance,
+  while helium has a very low boiling point, elements further down, such as xenon
+  and radon, exhibit higher boiling points compared to those above them.
+
+
+  In contrast, Group 1, known as the alkali metals, is located in the vertical column
+  on the far left of the periodic table. This group includes elements ranging from
+  lithium at the top to francium at the bottom. Alkali metals share several physical
+  properties: they are soft enough to be cut with a knife, they possess relatively
+  low melting points, and they have low densities. Unlike the noble gases, there is
+  a clear downward trend in the melting points of alkali metals. As you move down
+  Group 1, the melting point decreases. For example, lithium has a melting point of
+  180°C, while caesium has a melting point of 28°C. Based on this trend, one can predict
+  that francium, which sits below caesium, would have an even lower melting point,
+  likely in the range of 23-27°C.
+
+
+  Chemically, all Group 1 elements have one electron in their outer shell, which dictates
+  their chemical behaviour. When these metals react, their atoms each lose this single
+  outer electron to form positively charged ions. These ions achieve a stable electron
+  arrangement with a complete outer shell. A primary chemical characteristic of alkali
+  metals is their reaction with water. When an alkali metal reacts with water, it
+  produces a metal hydroxide and hydrogen gas. For example, sodium reacts with water
+  to form sodium hydroxide and hydrogen: 2Na(s) + 2H<sub>2</sub>O(l) → 2NaOH(aq) +
+  H<sub>2</sub>(g). The resulting sodium hydroxide is an alkali, a base that dissolves
+  in water to create an alkaline solution. This solution has a pH greater than 7 and
+  will turn universal indicator blue or purple.
+
+
+  The reactivity of Group 1 metals increases as you move down the group. This is evidenced
+  by the observations when these metals are added to water. Lithium fizzes steadily
+  and slowly disappears. Sodium fizzes more rapidly, melts into a ball, and disappears
+  quickly. Potassium reacts even more vigorously, burning with a lilac flame, melting
+  into a ball, and often disappearing with a small explosion. Because reactivity increases
+  down the group, one can predict that rubidium, which is below potassium, would react
+  even more violently, melting very quickly and disappearing almost instantly with
+  an explosion. This pattern of increasing reactivity is consistent across all chemical
+  reactions involving Group 1 elements, such as their reactions with chlorine.'
+multiple_choice:
+- question_num: 1
+  text: Where are the noble gases located in the periodic table?
+  A: Far left
+  B: Far right
+  C: Middle
+  D: Bottom row
+  answer: B
+  points: 1
+  explanation: Group 0 elements, or noble gases, are on the far right of the periodic
+    table.
+- question_num: 2
+  text: Why do elements in the same group have similar chemical properties?
+  A: They have the same number of protons
+  B: They have the same number of neutrons
+  C: They have the same number of electrons in their outer shell
+  D: They have the same atomic mass
+  answer: C
+  points: 1
+  explanation: Elements in the same group have the same number of electrons in their
+    outer shell.
+- question_num: 3
+  text: What happens to the boiling point as you go down Group 0?
+  A: It decreases
+  B: It stays the same
+  C: It increases
+  D: It becomes zero
+  answer: C
+  points: 1
+  explanation: As atoms become larger going down Group 0, intermolecular forces become
+    stronger, requiring more energy to overcome, thus increasing the boiling point.
+- question_num: 4
+  text: What is another name for Group 1 elements?
+  A: Noble gases
+  B: Alkali metals
+  C: Halogens
+  D: Transition metals
+  answer: B
+  points: 1
+  explanation: Group 1 elements are called the alkali metals.
+- question_num: 5
+  text: Which of these is a physical property of alkali metals?
+  A: They are hard
+  B: They have high densities
+  C: They have relatively low melting points
+  D: They are non-metals
+  answer: C
+  points: 1
+  explanation: Alkali metals are soft, have low densities, and have relatively low
+    melting points.
+- question_num: 6
+  text: What happens to the melting point as you go down Group 1?
+  A: It increases
+  B: It decreases
+  C: It stays the same
+  D: It fluctuates randomly
+  answer: B
+  points: 1
+  explanation: Going down group 1, the melting point decreases.
+- question_num: 7
+  text: How many electrons do Group 1 atoms have in their outer shell?
+  A: One
+  B: Two
+  C: Eight
+  D: Zero
+  answer: A
+  points: 1
+  explanation: Atoms of group 1 elements all have one electron in their outer shell.
+- question_num: 8
+  text: What is formed when a Group 1 element reacts?
+  A: A negatively charged ion
+  B: A neutral atom
+  C: A positively charged ion
+  D: A covalent bond
+  answer: C
+  points: 1
+  explanation: When a group 1 element reacts, its atoms each lose one electron to
+    form positively charged ions.
+- question_num: 9
+  text: What is produced when an alkali metal reacts with water?
+  A: Metal oxide and oxygen
+  B: Metal hydroxide and hydrogen
+  C: Metal chloride and water
+  D: Metal hydride and oxygen
+  answer: B
+  points: 1
+  explanation: The alkali metals react with water to produce a metal hydroxide and
+    hydrogen.
+- question_num: 10
+  text: What is the pH of an alkaline solution?
+  A: Less than 7
+  B: Exactly 7
+  C: Greater than 7
+  D: Zero
+  answer: C
+  points: 1
+  explanation: An alkaline solution has a pH greater than 7.
+- question_num: 11
+  text: How does the reactivity of Group 1 metals change as you go down the group?
+  A: It decreases
+  B: It increases
+  C: It stays the same
+  D: It disappears
+  answer: B
+  points: 1
+  explanation: The reactivity of these metals increases going down the group.
+- question_num: 12
+  text: What observation is made when potassium is added to water?
+  A: It fizzes steadily
+  B: It does not react
+  C: It burns with a lilac flame
+  D: It turns the water red
+  answer: C
+  points: 1
+  explanation: Potassium burns violently with sparks and a lilac flame.
+image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Periodic_table%2C_not_highlighted.svg/960px-Periodic_table%2C_not_highlighted.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
