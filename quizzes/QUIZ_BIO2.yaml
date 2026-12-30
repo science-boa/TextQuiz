@@ -1,0 +1,249 @@
+quiz_id: BIO2
+web_urls:
+- https://www.bbc.co.uk/bitesize/guides/zp4mk2p/revision/2
+- https://www.bbc.co.uk/bitesize/guides/zp4mk2p/revision/3
+- https://www.bbc.co.uk/bitesize/guides/zp4mk2p/revision/4
+title: Comprehensive Guide to Aerobic and Anaerobic Respiration
+resource_text: '### Understanding Respiration: Aerobic and Anaerobic Processes
+
+
+  All living organisms—plants, animals, fungi, and microorganisms—require a continuous
+  supply of energy to drive essential life processes such as active transport, protein
+  synthesis, muscle contraction, cell division, and maintaining body temperature in
+  endotherms. This energy is released through **cellular respiration**, an exothermic
+  chemical reaction that transfers chemical energy from respiratory substrates (primarily
+  **glucose**) into usable forms. Note that respiration is *not* breathing (ventilation),
+  which is the mechanical movement of gases into and out of exchange surfaces. Depending
+  on oxygen availability, cells use either aerobic or anaerobic respiration.
+
+
+  #### Aerobic Respiration
+
+  Aerobic respiration is the complete breakdown of glucose in the presence of oxygen.
+  During this process, glucose is **oxidised**—defined as the addition of oxygen,
+  removal of hydrogen, or removal of electrons—to carbon dioxide and water, releasing
+  a relatively large amount of energy per glucose molecule.
+
+
+  * **Word equation:** glucose + oxygen → carbon dioxide + water (+ energy released)
+
+  * **Symbol equation:** $\text{C}_6\text{H}_{12}\text{O}_6 + 6\text{O}_2 \rightarrow
+  6\text{CO}_2 + 6\text{H}_2\text{O}$ (+ energy released)
+
+  * **Cellular location:** Initial stages occur in the cytoplasm, while most energy
+  release takes place in the **mitochondria** (cells with high energy demands, such
+  as heart muscle or sperm cells, contain higher densities of mitochondria).
+
+
+  #### Anaerobic Respiration
+
+  When oxygen is absent or insufficient to meet demand, cells can release energy without
+  oxygen via anaerobic respiration. It is far less efficient than aerobic respiration
+  because the **incomplete oxidation of glucose** leaves stored chemical energy locked
+  in the products, releasing a small amount of energy quickly.
+
+
+  In **mammalian muscle tissue**, vigorous exercise causes **heart rate to increase**
+  to supply extra oxygen, but demand can still outpace delivery by the heart and lungs,
+  producing lactic acid:
+
+
+  $$\text{glucose} \rightarrow \text{lactic acid (+ energy released)}$$
+
+
+  During prolonged or vigorous exercise, **glycogen reserves in the muscles become
+  low** as more glucose is used for respiration. Lactic acid lowers pH in muscle cells
+  and contributes to muscle fatigue; after exercise, an **oxygen debt** remains—the
+  amount of extra oxygen required to oxidise lactic acid (and transport it to the
+  liver, where it is converted back to glucose/glycogen).
+
+
+  In **yeast and many plants**, anaerobic respiration is called **fermentation**,
+  producing ethanol and carbon dioxide:
+
+
+  $$\text{glucose} \rightarrow \text{ethanol} + \text{carbon dioxide (+ energy released)}$$
+
+
+  In **baking**, **bubbles of carbon dioxide** make dough rise and ethanol evaporates
+  during baking; in **brewing**, ethanol is retained. Wetland plants (such as those
+  in marshes) also use fermentation in low-oxygen environments.
+
+
+  #### Comparing Aerobic and Anaerobic Respiration: GCSE Exam Summary
+
+
+  | Feature | Aerobic Respiration | Anaerobic Respiration (Animals) | Anaerobic Respiration
+  (Yeast & Plants) |
+
+  |---|---|---|---|
+
+  | **Oxygen required?** | Yes | No | No |
+
+  | **Oxidation of glucose** | Complete | Incomplete | Incomplete |
+
+  | **Products** | $\text{CO}_2$ and $\text{H}_2\text{O}$ | Lactic acid | Ethanol
+  and $\text{CO}_2$ |
+
+  | **Energy yield** | High (largest transfer per glucose) | Low (rapid, short-term)
+  | Low |
+
+  | **Main site** | Cytoplasm and mitochondria | Cytoplasm | Cytoplasm |
+
+  | **Reversibility / recovery** | End products exit as waste | Oxygen debt cleared
+  post-exercise | Ethanol/$\text{CO}_2$ usually not reversed in-cell |
+
+
+  Exam-style *compare* questions almost always reward stating **all three** contrasts:
+  oxygen requirement, completeness of oxidation/products, and relative energy release
+  plus cellular location.'
+multiple_choice:
+- question_num: 1
+  text: What is the primary respiratory substrate used in respiration?
+  A: Water
+  B: Glucose
+  C: Lactic acid
+  D: Ethanol
+  answer: B
+  points: 1
+  explanation: The text states that glucose is the molecule normally used for respiration
+    and is the main respiratory substrate.
+- question_num: 2
+  text: Where does the majority of energy release occur during aerobic respiration?
+  A: Nucleus
+  B: Cell wall
+  C: Mitochondria
+  D: Vacuole
+  answer: C
+  points: 1
+  explanation: The text specifies that most of the energy released during aerobic
+    respiration is in the mitochondria.
+- question_num: 3
+  text: What is the word equation for aerobic respiration?
+  A: glucose + oxygen → carbon dioxide + water + energy
+  B: glucose → lactic acid + energy
+  C: glucose → ethanol + carbon dioxide + energy
+  D: oxygen + water → glucose + energy
+  answer: A
+  points: 1
+  explanation: 'The text provides the word equation: glucose + oxygen → carbon dioxide
+    + water + energy released.'
+- question_num: 4
+  text: What is produced when human muscle respires anaerobically?
+  A: Ethanol
+  B: Water
+  C: Lactic acid
+  D: Oxygen
+  answer: C
+  points: 1
+  explanation: The text states that glucose in muscle is converted to lactic acid
+    during anaerobic respiration.
+- question_num: 5
+  text: Which organism produces ethanol and carbon dioxide during anaerobic respiration?
+  A: Human muscle
+  B: Yeast
+  C: Liver cells
+  D: None of the above
+  answer: B
+  points: 1
+  explanation: The text states that yeast cells convert glucose into ethanol and carbon
+    dioxide.
+- question_num: 6
+  text: Where does anaerobic respiration occur within the cell?
+  A: Mitochondria
+  B: Nucleus
+  C: Cytoplasm
+  D: Cell membrane
+  answer: C
+  points: 1
+  explanation: The text states that anaerobic respiration occurs only in the cytoplasm
+    of cells.
+- question_num: 7
+  text: What is the term for the amount of extra oxygen required after vigorous exercise?
+  A: Muscle fatigue
+  B: Oxygen debt
+  C: Glycogen reserve
+  D: Oxidation
+  answer: B
+  points: 1
+  explanation: The text defines oxygen debt as the amount of extra oxygen required
+    by the body for recovery after vigorous exercise.
+- question_num: 8
+  text: Why does bread rise during the baking process?
+  A: The ethanol evaporates
+  B: The yeast produces oxygen
+  C: Bubbles of carbon dioxide are produced
+  D: The glucose expands
+  answer: C
+  points: 1
+  explanation: The text explains that bubbles of carbon dioxide make the bread rise.
+- question_num: 9
+  text: How is glucose oxidized?
+  A: By the removal of oxygen
+  B: By the addition of oxygen, removal of hydrogen, or removal of electrons
+  C: By the addition of water
+  D: By the addition of carbon dioxide
+  answer: B
+  points: 1
+  explanation: The text defines oxidation as the addition of oxygen, removal of hydrogen,
+    or removal of electrons.
+- question_num: 10
+  text: What happens to glycogen reserves during long periods of vigorous activity?
+  A: They increase
+  B: They remain constant
+  C: They become low
+  D: They are converted to water
+  answer: C
+  points: 1
+  explanation: The text states that glycogen reserves in the muscles become low as
+    more glucose is used for respiration.
+- question_num: 11
+  text: Which of the following is true about anaerobic respiration compared to aerobic?
+  A: It releases more energy
+  B: It is more efficient
+  C: It releases a small amount of energy quickly
+  D: It requires oxygen
+  answer: C
+  points: 1
+  explanation: The text notes that anaerobic respiration releases a small amount of
+    energy, but quickly.
+- question_num: 12
+  text: What is the chemical symbol for glucose?
+  A: CO2
+  B: H2O
+  C: C6H12O6
+  D: O2
+  answer: C
+  points: 1
+  explanation: The text lists C6H12O6 as the chemical symbol for glucose.
+- question_num: 13
+  text: What happens to the heart rate during exercise?
+  A: It decreases to save energy
+  B: It increases to supply extra oxygen
+  C: It stops temporarily
+  D: It remains unchanged
+  answer: B
+  points: 1
+  explanation: The text states the heart rate increases to supply the muscles with
+    extra oxygen.
+- question_num: 14
+  text: Why do some plants respire anaerobically?
+  A: They prefer ethanol
+  B: They grow in environments with low oxygen concentrations
+  C: They do not have mitochondria
+  D: They do not need energy
+  answer: B
+  points: 1
+  explanation: The text mentions plants that grow in marshes, where oxygen concentrations
+    are low, respire anaerobically.
+- question_num: 15
+  text: What is the result of the incomplete oxidation of glucose in anaerobic respiration?
+  A: The products still contain stored chemical energy
+  B: The products are only water
+  C: No energy is released
+  D: The products are only oxygen
+  answer: A
+  points: 1
+  explanation: The text states that in anaerobic respiration, the products still contain
+    stored chemical energy.
+image_url: https://images.squarespace-cdn.com/content/v1/5c5aed8434c4e20e953d6011/1595687697465-F3HYTTI6XPS0XZSXI0CS/aerobic+respiration+equation.jpg?format=750w
